@@ -1,0 +1,25 @@
+@ZachetAsp_HostAddress = http://localhost:5091
+
+POST {{ZachetAsp_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "secret123"
+}
+
+###
+
+POST {{ZachetAsp_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "secret123"
+}
+
+###
+
+GET {{ZachetAsp_HostAddress}}/api/profile
+Authorization: Bearer {{token}}
+Accept: application/json
