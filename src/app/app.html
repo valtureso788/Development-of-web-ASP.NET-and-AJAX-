@@ -1,0 +1,21 @@
+<div class="app-shell">
+  <header class="site-header">
+    <a class="brand" routerLink="/movies" aria-label="Киноархив — на главную">
+      <span class="brand-mark" aria-hidden="true">К</span>
+      <span>КИНОАРХИВ</span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a routerLink="/movies" routerLinkActive="active" ariaCurrentWhenActive="page">Фильмы</a>
+      <span class="nav-note">Коллекция для вечера</span>
+    </nav>
+  </header>
+
+  <main>
+    <router-outlet />
+  </main>
+
+  <footer class="site-footer">
+    <span>КИНОАРХИВ <span class="footer-dot">·</span> ВАШ СЛЕДУЮЩИЙ ФИЛЬМ УЖЕ ЗДЕСЬ</span>
+    <span>Кураторская коллекция · 2025</span>
+  </footer>
+</div>

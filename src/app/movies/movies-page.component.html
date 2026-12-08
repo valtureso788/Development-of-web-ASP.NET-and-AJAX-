@@ -1,0 +1,46 @@
+<section class="catalog-page">
+  <div class="page-heading">
+    <div class="eyebrow"><span class="eyebrow-line"></span> ВЫБРАНО ДЛЯ ВАС</div>
+    <div class="heading-row">
+      <div>
+        <h1>Истории, которые <span>остаются.</span></h1>
+        <p>Хорошее кино начинается с правильного выбора.</p>
+      </div>
+      <div class="collection-count">
+        <strong>{{ movies.length }}</strong>
+        <span>ФИЛЬМОВ<br />В КОЛЛЕКЦИИ</span>
+      </div>
+    </div>
+  </div>
+
+  <app-search-bar
+    [genres]="genres"
+    [(searchTerm)]="searchTerm"
+    [(selectedGenre)]="selectedGenre"
+  />
+
+  @if (searchTerm.trim().length === 1) {
+    <p class="search-hint" role="status">Введите минимум 2 символа, чтобы начать поиск.</p>
+  } @else {
+    <p class="search-hint search-hint--spacer" aria-hidden="true">&nbsp;</p>
+  }
+
+  <div class="results-heading">
+    <h2>{{ selectedGenre === 'Все жанры' ? 'Вся коллекция' : selectedGenre }}</h2>
+    <span>{{ filteredMovies.length }} {{ filteredMovies.length === 1 ? 'ФИЛЬМ' : 'ФИЛЬМОВ' }}</span>
+  </div>
+
+  @if (filteredMovies.length > 0) {
+    <div class="movie-grid">
+      @for (movie of filteredMovies; track movie.id) {
+        <app-movie-card [movie]="movie" />
+      }
+    </div>
+  } @else {
+    <div class="empty-state" role="status">
+      <span class="empty-icon" aria-hidden="true">⌕</span>
+      <h2>Ничего не найдено</h2>
+      <p>Попробуйте изменить запрос или выбрать другой жанр.</p>
+    </div>
+  }
+</section>
