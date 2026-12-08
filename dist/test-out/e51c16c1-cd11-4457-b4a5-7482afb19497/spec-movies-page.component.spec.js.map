@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/movies/movies-page.component.spec.ts"],
-  "sourcesContent": ["import { MoviesPageComponent } from './movies-page.component';\r\n\r\ndescribe('MoviesPageComponent', () => {\r\n  it('combines a director search with the selected genre', () => {\r\n    const page = new MoviesPageComponent();\r\n    page.searchTerm = 'НОЛАН';\r\n    page.selectedGenre = 'Фантастика';\r\n\r\n    expect(page.filteredMovies.map((movie) => movie.title)).toEqual(['Интерстеллар', 'Начало']);\r\n  });\r\n\r\n  it('does not apply a one-character search before the minimum length is reached', () => {\r\n    const page = new MoviesPageComponent();\r\n    page.searchTerm = 'x';\r\n    page.selectedGenre = 'Драма';\r\n\r\n    expect(page.filteredMovies.length).toBe(3);\r\n  });\r\n\r\n  it('returns an empty result when no movie matches', () => {\r\n    const page = new MoviesPageComponent();\r\n    page.searchTerm = 'фильма-которого-нет';\r\n\r\n    expect(page.filteredMovies).toEqual([]);\r\n  });\r\n});\r\n"],
-  "mappings": ";;;;;;;;AAAA;AAEA,SAAS,uBAAuB,MAAK;AACnC,KAAG,sDAAsD,MAAK;AAC5D,UAAM,OAAO,IAAI,oBAAmB;AACpC,SAAK,aAAa;AAClB,SAAK,gBAAgB;AAErB,WAAO,KAAK,eAAe,IAAI,CAAC,UAAU,MAAM,KAAK,CAAC,EAAE,QAAQ,CAAC,4EAAgB,sCAAQ,CAAC;EAC5F,CAAC;AAED,KAAG,8EAA8E,MAAK;AACpF,UAAM,OAAO,IAAI,oBAAmB;AACpC,SAAK,aAAa;AAClB,SAAK,gBAAgB;AAErB,WAAO,KAAK,eAAe,MAAM,EAAE,KAAK,CAAC;EAC3C,CAAC;AAED,KAAG,iDAAiD,MAAK;AACvD,UAAM,OAAO,IAAI,oBAAmB;AACpC,SAAK,aAAa;AAElB,WAAO,KAAK,cAAc,EAAE,QAAQ,CAAA,CAAE;EACxC,CAAC;AACH,CAAC;",
-  "names": []
-}
