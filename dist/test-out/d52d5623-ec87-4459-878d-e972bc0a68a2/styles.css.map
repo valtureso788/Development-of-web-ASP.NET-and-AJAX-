@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/styles.css"],
+  "sourcesContent": ["@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');\r\n\r\n:root {\r\n  color-scheme: light;\r\n  --paper: #f7f5f0;\r\n  --surface: #fffefa;\r\n  --ink: #252522;\r\n  --muted: #77766f;\r\n  --line: #e8e5de;\r\n  --accent: #bd5639;\r\n  --accent-dark: #98432d;\r\n  font-family: 'DM Sans', 'Segoe UI', sans-serif;\r\n  color: var(--ink);\r\n  background: var(--paper);\r\n  font-synthesis: none;\r\n  text-rendering: optimizeLegibility;\r\n  -webkit-font-smoothing: antialiased;\r\n  -moz-osx-font-smoothing: grayscale;\r\n}\r\n\r\n* {\r\n  box-sizing: border-box;\r\n}\r\n\r\nbody {\r\n  min-width: 320px;\r\n  margin: 0;\r\n}\r\n\r\nbutton,\r\ninput,\r\nselect {\r\n  font: inherit;\r\n}\r\n\r\nbutton,\r\na,\r\nselect {\r\n  -webkit-tap-highlight-color: transparent;\r\n}\r\n\r\n::selection {\r\n  color: #fff;\r\n  background: var(--accent);\r\n}\r\n"],
+  "mappings": ";;;AAEA;AACE,gBAAc;AACd,WAAS;AACT,aAAW;AACX,SAAO;AACP,WAAS;AACT,UAAQ;AACR,YAAU;AACV,iBAAe;AACf;AAAA,IAAa,SAAS;AAAA,IAAE,UAAU;AAAA,IAAE;AACpC,SAAO,IAAI;AACX,cAAY,IAAI;AAChB,kBAAgB;AAChB,kBAAgB;AAChB,0BAAwB;AACxB,2BAAyB;AAC3B;AAEA;AACE,cAAY;AACd;AAEA;AACE,aAAW;AACX,UAAQ;AACV;AAEA;AACA;AACA;AACE,QAAM;AACR;AAEA;AACA;AACA;AACE,+BAA6B;AAC/B;AAEA;AACE,SAAO;AACP,cAAY,IAAI;AAClB;",
+  "names": []
+}
